@@ -861,7 +861,7 @@ const HomePage = ({ onOpenBookingModal }) => {
             <Sparkles className="w-4 h-4 text-cyan-300" /> Start Your Journey Today
           </span>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-tight text-white">
             Give Your Child the Learning Experience<br />
             <span className="gold-text-gradient">They Deserve.</span>
           </h2>
